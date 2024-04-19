@@ -4,5 +4,6 @@
 Co-leads: [Alexandre Hafemeister](https://www.linkedin.com/in/alex-hafemeister/), [Barry Zhang](https://www.linkedin.com/in/brrzhang/)
 
 Senior Member: [John-Paul Chouery](https://www.linkedin.com/in/jchouery/)
+
 # 
 # Tasks
