@@ -1,5 +1,5 @@
 # Welcome to the AUV-embedded-2024 wiki!
-## In this wiki, you can find resources for learning the team structure, tasks we set to achieve and, about the AUV electrical designs. 
+## In this wiki, you can learn about the team structure, the problem we set to solve, and our methods. 
 # Team Structure
 Co-leads: [Alexandre Hafemeister](https://www.linkedin.com/in/alex-hafemeister/), [Barry Zhang](https://www.linkedin.com/in/brrzhang/)
 
