@@ -1,4 +1,4 @@
 # Welcome to the AUV-embedded-2024 wiki!
-In this wiki, you can find resources for learning the team structure, tasks we set to achieve and, about the AUV electrical designs. 
+## In this wiki, you can find resources for learning the team structure, tasks we set to achieve and, about the AUV electrical designs. 
 # Team Structure
 # Tasks
