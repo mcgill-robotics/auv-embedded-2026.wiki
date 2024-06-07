@@ -1,10 +1,36 @@
-# Welcome to the AUV-embedded-2024 wiki!
-## In this wiki, you can learn about the team structure, the problem we set to solve, and our methods. 
-# Team Structure
-Co-leads: [Alexandre Hafemeister](https://www.linkedin.com/in/alex-hafemeister/), [Barry Zhang](https://www.linkedin.com/in/brrzhang/)
+# Welcome to the AUV-Embedded-2024 Wiki!
 
-Senior Member: [John-Paul Chouery](https://www.linkedin.com/in/jchouery/), [Rafid Saif](https://www.linkedin.com/in/rafid-saif/)
+Welcome to the official wiki for the AUV-Embedded-2024 team at McGill Robotics! Here, you'll find information about our team's mission, structure, and the key components we develop. We aim to push the boundaries of underwater robotics by designing advanced PCBs and embedded systems for autonomous navigation and task performance.
 
-Member: [Andrew Kan](https://www.linkedin.com/in/andrew-kan1/), [Anna-joy Aylward Burgess](https://www.linkedin.com/in/anna-joy-aylward-burgess-38362b198/), [Sam Faubert](https://www.linkedin.com/in/samuel-faubert/), [Celine Shao](https://www.linkedin.com/in/c%C3%A9line-shao-3700a1256/), [Farah Mehzabeen](https://www.linkedin.com/in/farah-mehzabeen/), Yuhen Liu
+## Overview
+We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at McGill Robotics. Our mission is to design and implement the PCBs and embedded systems that power our underwater robot, enabling it to navigate and perform tasks autonomously. Our team comprises dedicated students with diverse skills in electrical, computer, and software engineering.
 
-# Tasks
+## Team Structure
+
+### Co-leads
+- [Alexandre Hafemeister](https://www.linkedin.com/in/alex-hafemeister/)
+- [Barry Zhang](https://www.linkedin.com/in/brrzhang/)
+
+### Senior Members
+- [John-Paul Chouery](https://www.linkedin.com/in/jchouery/)
+- [Rafid Saif](https://www.linkedin.com/in/rafid-saif/)
+
+### Members
+- [Andrew Kan](https://www.linkedin.com/in/andrew-kan1/)
+- [Anna-joy Aylward Burgess](https://www.linkedin.com/in/anna-joy-aylward-burgess-38362b198/)
+- [Sam Faubert](https://www.linkedin.com/in/samuel-faubert/)
+- [Celine Shao](https://www.linkedin.com/in/c%C3%A9line-shao-3700a1256/)
+- [Farah Mehzabeen](https://www.linkedin.com/in/farah-mehzabeen/)
+- Yuhen Liu
+
+## Main PCBs
+
+Our AUV incorporates five main PCBs, each serving a critical function:
+
+- **Actuator board**: Controls the robot's grabber, dropper, and torpedo.
+- **Display board**: Powers the pressure sensor and displays critical data.
+- **Power board**: Manages power distribution to various components and the thrusters.
+- **Pressure sensor board**: Monitors underwater pressure to calcualte depth underwater.
+- **Hydrophone board**: Detects and processes acoustic signals for positioning.
+
+All boards, except for the hydrophone board, use the Teensy 4.0 microcontroller and are powered by the Arduino framework. The folder structure is organized using PlatformIO. The hydrophone board utilizes an STM32 microcontroller for enhanced processing capabilities.
