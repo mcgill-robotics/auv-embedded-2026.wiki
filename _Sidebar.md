@@ -1,7 +1,7 @@
 ## Sidebar
 
-- [Home](#home)
-- [Embedded Systems Tutorial](#1.-Embedded-Systems-Tutorial)
+- [Home](/home)
+- [Embedded Systems Tutorial](/1.-Embedded-Systems-Tutorial)
   - [Microcontrollers](#microcontrollers)
   - [Arduino IDE](#arduino-ide)
   - [Basic Arduino Projects](#basic-arduino-projects)
