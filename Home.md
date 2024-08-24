@@ -7,21 +7,24 @@ We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at
 
 ## Team Structure
 
-### Co-leads
-- [Alexandre Hafemeister](https://www.linkedin.com/in/alex-hafemeister/)
-- [Barry Zhang](https://www.linkedin.com/in/brrzhang/)
+### Electrical Leads
+- [John-Paul Chouery](https://www.linkedin.com/in/jchouery/)
+- [Andrew Kan](https://www.linkedin.com/in/andrew-kan1/)
+
+### Project Managers
+- [Barry Zhang](https://www.linkedin.com/in/brrzhang/) (Electrical Advisor)
+- Celina Belleville
 
 ### Senior Members
-- [John-Paul Chouery](https://www.linkedin.com/in/jchouery/)
-- [Rafid Saif](https://www.linkedin.com/in/rafid-saif/)
-
-### Members
-- [Andrew Kan](https://www.linkedin.com/in/andrew-kan1/)
+- [Rafid Saif](https://www.linkedin.com/in/rafid-saif/) (Electrical Advisor)
+- Winnie Pan (Mechanical Advisor)
 - [Anna-joy Aylward Burgess](https://www.linkedin.com/in/anna-joy-aylward-burgess-38362b198/)
 - [Sam Faubert](https://www.linkedin.com/in/samuel-faubert/)
 - [Celine Shao](https://www.linkedin.com/in/c%C3%A9line-shao-3700a1256/)
 - [Farah Mehzabeen](https://www.linkedin.com/in/farah-mehzabeen/)
 - Yuhen Liu
+- Nathan
+- Yessine
 
 ## Main PCBs
 
