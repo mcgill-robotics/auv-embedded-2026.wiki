@@ -1,11 +1,11 @@
 ## Sidebar
 
-- [Home](/home)
-- [Embedded Systems Tutorial](/1.-Embedded-Systems-Tutorial)
-  - [Microcontrollers](#microcontrollers)
-  - [Arduino IDE](#arduino-ide)
-  - [Basic Arduino Projects](#basic-arduino-projects)
-  - [On Your Own](#on-your-own)
+- [Home](https://github.com/mcgill-robotics/auv-embedded-2024/wiki)
+- [Embedded Systems Tutorial](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.-Embedded-Systems-Tutorial)
+  - [Microcontrollers](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.1-Microcontrollers)
+  - [Arduino IDE](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.2-Arduino-IDE)
+  - [Basic Arduino Projects](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.3-Basic-Arduino-Projects)
+  - [On Your Own](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.4-On-Your-Own)
   - [Sample Answer](#sample-answer)
   - [More Arduino Basics](#more-arduino-basics)
   - [Actuator Code Introduction](#actuator-code-introduction)
