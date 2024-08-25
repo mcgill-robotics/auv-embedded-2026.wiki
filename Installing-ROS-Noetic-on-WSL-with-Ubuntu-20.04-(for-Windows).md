@@ -69,6 +69,10 @@ Before you start, you can refer to the following webpages for detailed instructi
    - Launch VSCode in Windows, then type `code` in your Ubuntu terminal. VSCode from Windows should launch in your Ubuntu environment.
 
 10. **Connect USB Devices to WSL**
+    - Run the following command in a terminal:
+      ```bash
+      wsl --update
+      ```
     - Download the `.msi` from this [link](https://github.com/dorssel/usbipd-win/releases) and run it to install USB support.
 
 11. **List USB Devices**
