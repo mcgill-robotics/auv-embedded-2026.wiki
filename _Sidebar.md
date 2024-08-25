@@ -12,6 +12,8 @@
   - [Pressure Sensor Code Introduction](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.8-Pressure-Sensor-Code-Introduction)
   - [Thruster Code Introduction](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.9-Thruster-Code-Introduction)
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.10-What-to-Do-Now)
+- [Electronics/PCB Design Tutorial]
+- [ROS Tutorial]
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-Device-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.1-Installing-Micro%E2%80%90ROS-on-Teensy)
   - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.2-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows))
