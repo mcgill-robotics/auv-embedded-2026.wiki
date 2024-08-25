@@ -37,7 +37,10 @@ Before you start, you can refer to the following webpages for detailed instructi
 
    Alternatively, you can run Ubuntu directly through WSL:
    - Open a terminal.
-   - Run the following command `wsl --set-default Ubuntu-20.04`.
+   - Run the following command
+     ```bash
+     wsl --set-default Ubuntu-20.04
+     ```
    - You can now run Ubuntu by simply typing `wsl` in you terminal.
 
 7. **Verify Ubuntu Installation**
