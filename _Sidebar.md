@@ -12,8 +12,15 @@
   - [Pressure Sensor Code Introduction](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.8-Pressure-Sensor-Code-Introduction)
   - [Thruster Code Introduction](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.9-Thruster-Code-Introduction)
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.10-What-to-Do-Now)
-- [PCB Design Tutorial]
-- [ROS Tutorial]
+- [PCB Design Tutorial](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.-PCB-Design-Tutorial)
+  - [Basic Electrical Components](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.1-Basic-Electrical-Components)
+  - [Transistors: BJT and MOSFET](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.2-Transistors:-BJT-and-MOSFET)
+  - [Simulation and Validation](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.3-Simulation-and-Validation)
+  - [Applications and Exercises](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.4-Applications-and-Exercises)
+  - [PCB Design Basics](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.5-PCB-Design-Basics)
+  - [Pressure Sensor PCB](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.6-Pressure-Sensor-PCB)
+- [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/3.-ROS)
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-Device-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.1-Installing-Micro%E2%80%90ROS-on-Teensy)
   - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.2-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows))
+- [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Electrical-Architecture)
