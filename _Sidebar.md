@@ -19,6 +19,7 @@
   - [Applications and Exercises](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.4-Applications-and-Exercises)
   - [PCB Design Basics](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.5-PCB-Design-Basics)
   - [Pressure Sensor PCB](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.6-Pressure-Sensor-PCB)
+  - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.7-What-to-Do-Now)
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/3.-ROS)
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-Device-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.1-Installing-Micro%E2%80%90ROS-on-Teensy)
