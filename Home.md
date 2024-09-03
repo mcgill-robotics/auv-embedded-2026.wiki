@@ -37,3 +37,7 @@ Our AUV incorporates five main PCBs, each serving a critical function:
 - **Hydrophone board**: Detects and processes acoustic signals for positioning.
 
 All boards, except for the hydrophone board, use the Teensy 4.0 microcontroller and are powered by the Arduino framework. The folder structure is organized using PlatformIO. The hydrophone board utilizes an STM32 microcontroller for enhanced processing capabilities.
+
+## Anonymouse Disclosure Form
+
+If you would like to send something anonymously to the electrical leads, you can do so through the [AUV Electrical Anonymous Disclosure Form](https://forms.gle/qo5vXNf3iWWJUFg2A).
