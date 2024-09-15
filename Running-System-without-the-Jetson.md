@@ -1,8 +1,10 @@
 This guide will walk you through running the thrusters without the Jetson. These steps were tested on Windows 11. Docker on MacOS will likely have a similar procedure, but it has not yet been tested.
 
-Prerequisites
-- ROS Noetic on WSL with Ubuntu 20.04 (look at the other tutorials for this)
-- Electrical setup with power supply / batteries - please speak with a lead first
+**Prerequisites**
+   - ROS Noetic on WSL with Ubuntu 20.04 (look at the other tutorials for this)
+   - Electrical setup with power supply / batteries - please speak with a lead first
+
+# Steps
 
 1. **Open WSL**
 
