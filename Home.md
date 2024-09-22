@@ -1,6 +1,6 @@
-# Welcome to the AUV-Embedded-2024 Wiki!
+# Welcome to the AUV-Embedded-2025 Wiki!
 
-Welcome to the official wiki for the AUV-Embedded-2024 team at McGill Robotics! Here, you'll find information about our team's mission, structure, and the key components we develop. We aim to push the boundaries of underwater robotics by designing advanced PCBs and embedded systems for autonomous navigation and task performance.
+Welcome to the official wiki for the AUV-Embedded-2025 team at McGill Robotics! Here, you'll find information about our team's mission, structure, and the key components we develop. We aim to push the boundaries of underwater robotics by designing advanced PCBs and embedded systems for autonomous navigation and task performance.
 
 ## Overview
 We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at McGill Robotics. Our mission is to design and implement the PCBs and embedded systems that power our underwater robot, enabling it to navigate and perform tasks autonomously. Our team comprises dedicated students with diverse skills in electrical, computer, and software engineering.
