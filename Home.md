@@ -32,7 +32,7 @@ Our AUV incorporates five main PCBs, each serving a critical function:
 - **Actuator board**: Controls the robot's grabber, dropper, and torpedo.
 - **Display board**: Powers the pressure sensor and displays critical data.
 - **Power board**: Manages power distribution to various components and the thrusters.
-- **Pressure sensor board**: Monitors underwater pressure to calcualte depth underwater.
+- **Pressure sensor board**: Monitors underwater pressure to calculate depth underwater.
 - **Hydrophone board**: Detects and processes acoustic signals for positioning.
 
 All boards, except for the hydrophone board, use the Teensy 4.0 microcontroller and are powered by the Arduino framework. The folder structure is organized using PlatformIO. The hydrophone board utilizes an STM32 microcontroller for enhanced processing capabilities.
