@@ -21,6 +21,7 @@
   - [Pressure Sensor PCB](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.6-Pressure-Sensor-PCB)
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.7-What-to-Do-Now)
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/3.-ROS)
+  - [Testing Actuator with ROS and WSL](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/Testing-Actuator-with-ROS-and-WSL)
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-Device-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.1-Installing-Micro%E2%80%90ROS-on-Teensy)
   - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.2-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows))
