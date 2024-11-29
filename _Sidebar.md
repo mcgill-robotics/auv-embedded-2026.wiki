@@ -27,3 +27,4 @@
   - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.2-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows))
   - [Running System without Jetson](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/Running-System-without-the-Jetson)
 - [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Electrical-Architecture)
+- [IMU](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/IMU)
