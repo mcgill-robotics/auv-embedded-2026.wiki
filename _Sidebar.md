@@ -21,7 +21,7 @@
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.7-What-to-Do-Now)
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/3.-ROS)
   - [rosserial](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/3.1-rosserial)
-  - [micro-ROS](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/3.2-micro-ROS)
+  - [micro-ROS](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/3.2-micro%E2%80%90ROS)
   - [Testing Actuator with ROS and WSL](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/3.3-Testing-Actuator-with-ROS-and-WSL)
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-Device-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.1-Installing-Micro%E2%80%90ROS-on-Teensy)
