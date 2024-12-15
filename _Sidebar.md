@@ -42,3 +42,4 @@
   - [DVL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.8-DVL)
   - [IMU (SBG)](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/6.-9-IMU-(SBG))
   - [IMU (Movella)](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/6.-10-IMU-(Movella))
+  - [Jetson](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/6.-11-Jetson)
