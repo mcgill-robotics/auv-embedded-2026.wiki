@@ -32,13 +32,13 @@
   - [How to Assemble Robot](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/5.1-How-to-Assemble-Robot)
   - [How to Run the Robot](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/5.2-How-to-Run-the-Robot)
 - [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.-Electrical-Architecture)
-  - [IMU](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/IMU)
-  - [Power Board](#) <!-- Placeholder for Power Board page -->
-  - [Actuator Board](#) <!-- Placeholder for Actuator Board page -->
-  - [Pressure Sensor Board](#) <!-- Placeholder for Pressure Sensor Board page -->
-  - [Display Board](#) <!-- Placeholder for Display Board page -->
-  - [IMU (SBG)](#) <!-- Placeholder for IMU (SBG) page -->
-  - [IMU (Movella)](#) <!-- Placeholder for IMU (Movella) page -->
-  - [DVL](#) <!-- Placeholder for DVL page -->
-  - [Front Camera](#) <!-- Placeholder for Front Camera page -->
-  - [Down Camera](#) <!-- Placeholder for Down Camera page -->
+  - [Power Board](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.1-Power-Board)
+  - [Actuator Board](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.2-Actuator-Board)
+  - [Pressure Sensor Board](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.3-Pressure-Sensor-Board)
+  - [Display Board](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.4-Display-Board)
+  - [Hydrophone Board](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.5-Hydrophone-Board)
+  - [Front Camera](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.6-Front-Camera)
+  - [Down Camera](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.7-Down-Camera)
+  - [DVL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.8-DVL)
+  - [IMU (SBG)](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/6.-9-IMU-(SBG))
+  - [IMU (Movella)](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/6.-10-IMU-(Movella))
