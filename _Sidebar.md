@@ -26,7 +26,7 @@
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-Device-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.1-Installing-Micro%E2%80%90ROS-on-Teensy)
   - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.2-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows))
-  - [Running System without Jetson](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/Running-System-without-the-Jetson)
+  - [Running System without Jetson](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/4.3-Running-System-without-the-Jetson)
 - Running System
   - [How to Run the Robot](#) <!-- Placeholder for the page about running the robot -->
 - [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Electrical-Architecture)
