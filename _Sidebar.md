@@ -27,7 +27,7 @@
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.7-What-to-Do-Now)
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/3.-ROS)
   - ROSSerial
-  - MicroROS
+  - micro-ROS
   - [Testing Actuator with ROS and WSL](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/Testing-Actuator-with-ROS-and-WSL)
 - [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Electrical-Architecture)
   - [IMU](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/IMU)
