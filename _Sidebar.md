@@ -31,7 +31,7 @@
 - [Robot Assembly and Setup](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/5.-Robot-Assembly-and-Setup)
   - [How to Assemble Robot](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/5.1-How-to-Assemble-Robot)
   - [How to Run the Robot](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/5.2-How-to-Run-the-Robot)
-- [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Electrical-Architecture)
+- [Electrical Architecture](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/6.-Electrical-Architecture)
   - [IMU](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/IMU)
   - [Power Board](#) <!-- Placeholder for Power Board page -->
   - [Actuator Board](#) <!-- Placeholder for Actuator Board page -->
