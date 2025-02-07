@@ -69,6 +69,8 @@ Identify the device (in this case, the power board Teensy).
 
 ## Testing an MCU Running rosserial
 
+If the MCU you want to test includes any custom messages, you will have to proceed by building and sourcing just like in the propulsion example instead of simply running `roscore`. The process is much more complicated, and I recommend to avoid custom messages where possible.
+
 To test an MCU running rosserial, follow these steps:
 
 1. Start a `tmux` session:
