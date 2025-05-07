@@ -22,7 +22,7 @@ We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at
 - [Sam Faubert](https://www.linkedin.com/in/samuel-faubert/)
 - [Celine Shao](https://www.linkedin.com/in/c%C3%A9line-shao-3700a1256/)
 - [Farah Mehzabeen](https://www.linkedin.com/in/farah-mehzabeen/)
-- [Yuheng Liu](https://www.linkedin.com/in/yuheng-liu-464095266/
+- [Yuheng Liu](https://www.linkedin.com/in/yuheng-liu-464095266/)
 - Nathan Savard
 
 ## Main PCBs
