@@ -13,16 +13,16 @@ We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at
 
 ### Project Managers
 - [Barry Zhang](https://www.linkedin.com/in/brrzhang/) (Electrical Advisor)
-- Celina Belleville
+- [Celina Belleville](https://www.linkedin.com/in/cbelleville/)
 
 ### Senior Members
 - [Rafid Saif](https://www.linkedin.com/in/rafid-saif/) (Electrical Advisor)
-- Winnie Pan (Mechanical Advisor)
+- [Winnie Pan](https://www.linkedin.com/in/winnie-pan-b454471aa/) (Mechanical Advisor)
 - [Anna Joy Aylward Burgess](https://www.linkedin.com/in/anna-joy-aylward-burgess-38362b198/)
 - [Sam Faubert](https://www.linkedin.com/in/samuel-faubert/)
 - [Celine Shao](https://www.linkedin.com/in/c%C3%A9line-shao-3700a1256/)
 - [Farah Mehzabeen](https://www.linkedin.com/in/farah-mehzabeen/)
-- Yuheng Liu
+- [Yuheng Liu](https://www.linkedin.com/in/yuheng-liu-464095266/
 - Nathan Savard
 
 ## Main PCBs
