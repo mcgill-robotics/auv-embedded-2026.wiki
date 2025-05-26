@@ -1,1 +1,3 @@
-<iframe width="560" height="315" src="https://www.youtube.com/embed/PXFBqa_HyIQ?si=po-hMJqQGBONOPMd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[How to Solder + Soldering Through-hole Components](https://youtu.be/PXFBqa_HyIQ?si=GxfswPWothrGgnzv)
+[How to Solder + Soldering SMD Components](https://youtu.be/fYInlAmPnGo?si=2W9KEWNk6kYF6MNG)
+`smd = surface mount device`
