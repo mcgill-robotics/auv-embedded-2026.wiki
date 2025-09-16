@@ -12,8 +12,8 @@ We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at
 - [Yau Hong Chau](https://ca.linkedin.com/in/yauchau)
 
 ### Project Managers
-- [John-Paul Chouery](https://www.linkedin.com/in/jchouery/) (Electrical Advisor)
 - [Caileigh Bates](https://ca.linkedin.com/in/caileigh-bates-302152230)
+- [John-Paul Chouery](https://www.linkedin.com/in/jchouery/) (Electrical Advisor)
 
 ### Senior Members
 To be posted
