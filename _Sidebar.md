@@ -13,7 +13,7 @@
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.10-What-to-Do-Now)
 - [PCB Design Tutorial](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.-PCB-Design-Tutorial)
   - [Basic Electrical Components](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.1-Basic-Electrical-Components)
-  - [Transistors: BJT and MOSFET](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.2-Transistors:-BJT-and-MOSFET)
+  - [Transistors: BJT and MOSFET](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/2.2-Transistors-%E2%80%90-BJT-and-MOSFET)
   - [Simulation and Validation](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.3-Simulation-and-Validation)
   - [Applications and Exercises](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.4-Applications-and-Exercises)
   - [PCB Design Basics](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.5-PCB-Design-Basics)
