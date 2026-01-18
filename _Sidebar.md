@@ -1,6 +1,6 @@
 ## Sidebar
 - [Home](https://github.com/mcgill-robotics/auv-embedded-2024/wiki)
-- [Embedded Systems Tutorial](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.-Embedded-Systems-Tutorial)
+- [Embedded Systems Tutorials](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.-Embedded-Systems-Tutorial)
   - [Microcontrollers](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.1-Microcontrollers)
   - [Arduino IDE](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.2-Arduino-IDE)
   - [Basic Arduino Projects](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.3-Basic-Arduino-Projects)
@@ -12,7 +12,7 @@
   - [Thruster Code Introduction](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.9-Thruster-Code-Introduction)
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/1.10-What-to-Do-Now)
   - [Teensy and PIO Setup for Testing](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/1.11-Teensy-and-PIO-Setups)
-- [PCB Design Tutorial](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.-PCB-Design-Tutorial)
+- [PCB Design Tutorials](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.-PCB-Design-Tutorial)
   - [Basic Electrical Components](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.1-Basic-Electrical-Components)
   - [Transistors: BJT and MOSFET](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/2.2-Transistors-%E2%80%90-BJT-and-MOSFET)
   - [Simulation and Validation](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.3-Simulation-and-Validation)
