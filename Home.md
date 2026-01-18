@@ -1,16 +1,15 @@
 # Welcome to the AUV-Embedded-2026 Wiki!
 
-Welcome to the official wiki for the AUV-Embedded-2026 team at McGill Robotics! Here, you'll find information about our team's mission, structure, and the key components we develop. We aim to push the boundaries of underwater robotics by designing advanced PCBs and embedded systems for autonomous navigation and task performance.
+Welcome to the official wiki for the AUV-Embedded-2026 team at McGill Robotics! We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at McGill Robotics. Our mission is to design and implement the PCBs and embedded systems that power our underwater robot, enabling it to navigate and perform tasks autonomously. Our team comprises dedicated students with diverse skills in electrical, computer, and software engineering. 
+
+Here, you'll find information about our team's mission, structure, and the key components we develop. We aim to push the boundaries of underwater robotics by designing advanced PCBs and embedded systems for autonomous navigation and task performance.
 
 On this wiki you will find:
 * Tutorials for team members
 * Guides to tools used by our team
-* Overview of the electrical and embedded architecture
+* Overview of the [electrical](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/6.-Electrical-Architecture) and [embedded](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/Embedded-Architecture) architectures.
 
 _Looking for something else? Check out the [Software wiki page](https://github.com/mcgill-robotics/AUV-2026/wiki) for a more complete directory of information about our team or see the [McGill Robotics Website](https://mcgillrobotics.com/auv)._
-
-## Overview
-We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at McGill Robotics. Our mission is to design and implement the PCBs and embedded systems that power our underwater robot, enabling it to navigate and perform tasks autonomously. Our team comprises dedicated students with diverse skills in electrical, computer, and software engineering.
 
 ## Team Structure
 
