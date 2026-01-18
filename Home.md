@@ -18,7 +18,18 @@ We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at
 - [John-Paul Chouery](https://www.linkedin.com/in/jchouery/) (Electrical Advisor)
 
 ### Senior Members
-To be posted
+* [Alec Boudreau](https://www.linkedin.com/in/alec-c-boudreau/)
+* [Rachel Bunsick](https://www.linkedin.com/in/rachel-bunsick/)
+* [Masa El-Soufi](https://www.linkedin.com/in/masa-el-soufi-98b6b1249/)
+* [Nathaniel Factor](https://www.linkedin.com/in/nathaniel-factor/)
+* [Sheng-Jie (Jay) Huang](https://www.linkedin.com/in/sheng-jie-huang/)
+* [Yeonung Kim](https://www.linkedin.com/in/yeonung-kim/)
+* Matt Levasseur
+* [Dorothy Ma](https://www.linkedin.com/in/dorothy-maa/)
+* [Benjamin Nysetvold](https://www.linkedin.com/in/benjamin-nysetvold/)
+* [Tinhinane Ramdani](https://www.linkedin.com/in/tinhinane-ramdani-00562632b/)
+* [Céline Shao](https://www.linkedin.com/in/c%C3%A9line-shao/)
+* [Jason Wang](https://www.linkedin.com/in/jasonwangrb/)
 
 ## Main PCBs
 
