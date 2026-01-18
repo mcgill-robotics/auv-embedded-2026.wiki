@@ -21,6 +21,7 @@
   - [Pressure Sensor PCB](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.6-Pressure-Sensor-PCB)
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.7-What-to-Do-Now)
   - [How to Solder](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/Soldering)
+- [Bench Skills Tutorials](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/Bench-Skills)
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/3.-ROS)
   - [rosserial](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/3.1-rosserial)
   - [micro-ROS](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/3.2-micro%E2%80%90ROS)
