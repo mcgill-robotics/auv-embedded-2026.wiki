@@ -1,3 +1,5 @@
+_This page contains information relating to ROSSerial (ROS 1). As of September 2025, our team has fully migrated from ROSSerial (ROS 1) to micro-ROS (ROS 2). All new code contributions must use the micro-ROS library. Support for rosserial has been deprecated and will not be merged into the main branch._
+
 1.Download Docker. Go on official website and make sure to select the one that is appropriate to your chip (i.e silicon or intel).
 
 2.Sign in or Sign up (you can also sign up with Google its easier) 
