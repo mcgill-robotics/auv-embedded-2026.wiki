@@ -2,6 +2,11 @@
 
 Welcome to the official wiki for the AUV-Embedded-2026 team at McGill Robotics! Here, you'll find information about our team's mission, structure, and the key components we develop. We aim to push the boundaries of underwater robotics by designing advanced PCBs and embedded systems for autonomous navigation and task performance.
 
+On this wiki you will find:
+* Tutorials for team members
+* Guides to tools used by our team
+* Overview of the electrical and embedded architecture
+
 _Looking for something else? Check out the [Software wiki page](https://github.com/mcgill-robotics/AUV-2026/wiki) for a more complete directory of information about our team._
 
 ## Overview
