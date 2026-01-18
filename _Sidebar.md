@@ -29,7 +29,7 @@
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Device-Setup)
   - [Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.1-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.2-Installing-Micro%E2%80%90ROS-on-Teensy)
-  - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/4.3-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows)
+  - [Installing ROS Noetic on WSL](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/4.3-Installing-ROS-Noetic-on-WSL-with-Ubuntu-20.04-(for-Windows))
   - [Installing ROS Noetic on MacOs](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/How-to-Install-Docker-on-Mac-to-Use-ROS1-(Rosserial))
   - [Running System without Jetson](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/4.4-Running-System-without-the-Jetson)
 - [Robot Assembly and Setup](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/5.-Robot-Assembly-and-Setup)
