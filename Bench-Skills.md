@@ -1,0 +1,1 @@
+This section includes a directory of some basic tutorials for skills that are useful for assembly, testing, and construction of the electrical system of the AUV. These resources are a starting guide, and we highly recommend you search for your own guides online to supplement (Instagram reels is weirdly helpful for this).
