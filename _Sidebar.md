@@ -22,6 +22,7 @@
   - [What to Do Now](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/2.7-What-to-Do-Now)
 - [Bench Skills Tutorials](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/3.-Bench-Skills)
   - [Soldering](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/Soldering)
+  - [Hardware Diagnostics](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/Hardware-Diagnostics)
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-ROS)
   - [rosserial](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/4.1-rosserial)
   - [micro-ROS](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/4.2-micro%E2%80%90ROS)
