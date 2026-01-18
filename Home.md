@@ -7,7 +7,7 @@ On this wiki you will find:
 * Guides to tools used by our team
 * Overview of the electrical and embedded architecture
 
-_Looking for something else? Check out the [Software wiki page](https://github.com/mcgill-robotics/AUV-2026/wiki) for a more complete directory of information about our team._
+_Looking for something else? Check out the [Software wiki page](https://github.com/mcgill-robotics/AUV-2026/wiki) for a more complete directory of information about our team or see the [McGill Robotics Website](https://mcgillrobotics.com/auv)._
 
 ## Overview
 We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at McGill Robotics. Our mission is to design and implement the PCBs and embedded systems that power our underwater robot, enabling it to navigate and perform tasks autonomously. Our team comprises dedicated students with diverse skills in electrical, computer, and software engineering.
