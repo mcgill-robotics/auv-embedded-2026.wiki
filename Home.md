@@ -1,6 +1,6 @@
 # Welcome to the AUV-Embedded-2026 Wiki!
 
-> ## 🌊  Quick Links
+>  🌊  **Quick Links**
 > - [How to Assemble the Robot](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/5.1-How-to-Assemble-Robot)
 > - [How to Run the Robot](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/5.2-How-to-Run-the-Robot)
 
