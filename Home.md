@@ -1,8 +1,8 @@
-# Welcome to the AUV-Embedded-2026 Wiki!
-
 >  🌊  **Quick Links**
 > - [How to Assemble the Robot](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/5.1-How-to-Assemble-Robot)
 > - [How to Run the Robot](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/5.2-How-to-Run-the-Robot)
+
+# Welcome to the AUV-Embedded-2026 Wiki!
 
 Welcome to the official wiki for the AUV-Embedded-2026 team at McGill Robotics! We are the electrical subteam of the AUV (Autonomous Underwater Vehicle) team at McGill Robotics. Our mission is to design and implement the PCBs and embedded systems that power our underwater robot, enabling it to navigate and perform tasks autonomously. Our team comprises dedicated students with diverse skills in electrical, computer, and software engineering. 
 
