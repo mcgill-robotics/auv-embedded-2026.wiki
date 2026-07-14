@@ -26,7 +26,7 @@
 - [ROS](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/4.-ROS)
   - [rosserial](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/4.1-rosserial)
   - [micro-ROS Code Skeleton](https://github.com/mcgill-robotics/auv-embedded-2025/wiki/4.2-micro%E2%80%90ROS)
-  - [micro-ROS Tutorial with Torpedo Code](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/4.3-microROS-Tutorial-with-Torpedo-Code#code)
+  - [micro-ROS Tutorial with Torpedo Code](https://github.com/mcgill-robotics/auv-embedded-2026/wiki/4.3-microROS-Tutorial-with-Torpedo-Code)
 - [Device Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.-Device-Setup)
   - [Setup](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.1-Setup)
   - [Installing Micro‐ROS on Teensy](https://github.com/mcgill-robotics/auv-embedded-2024/wiki/5.2-Installing-Micro%E2%80%90ROS-on-Teensy)
